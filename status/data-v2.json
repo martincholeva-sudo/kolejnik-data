@@ -1,11 +1,11 @@
 {
   "channel": "data-v2",
-  "revision": "f1d6405ff444a421c00c26b8bac8745229445cf46c7bc3dc158925d847c6bf87",
-  "sourceCheckedAt": "2026-12-14T02:28:15.377466+00:00",
-  "start": "2026-12-13",
-  "end": "2026-12-26",
-  "deliveryVerifiedAt": "2026-12-14T02:30:26.051846+00:00",
+  "revision": "78c3c528b3a0b3b21a54ffa2b552fd06e5c2d8d5a5a0497d11bcf2337e2b40fe",
+  "sourceCheckedAt": "2026-12-14T19:06:46.015191+00:00",
+  "start": "2026-12-14",
+  "end": "2026-12-27",
+  "deliveryVerifiedAt": "2026-12-14T19:10:55.687947+00:00",
   "webAndMobileVerified": true,
-  "updaterCommit": "e26954df7e8e92dfb41d167914b40e569ace3305",
-  "run": "49198570157"
+  "updaterCommit": "13c7b5848f11d2bd46d4130e359592449cffc065",
+  "run": "49368309871"
 }
