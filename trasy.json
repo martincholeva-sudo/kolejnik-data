@@ -1,0 +1,272 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-18T21:09:23Z",
+  "events": [
+    {
+      "id": 217,
+      "name": "Nákladové nádraží Žižkov – Ohrada",
+      "scope": "both",
+      "start": "2026-10-11T00:00:00+02:00",
+      "end": "2026-12-18T23:59:00+01:00",
+      "lines": [
+        5,
+        7,
+        9,
+        10,
+        11,
+        16,
+        34,
+        95,
+        98
+      ],
+      "standalone": false,
+      "rows": [
+        {
+          "line": 5,
+          "kind": "change",
+          "points": [
+            "Slivenec",
+            "…",
+            "Jindřišská",
+            "Masarykovo nádraží",
+            "Bílá labuť",
+            "Těšnov",
+            "Vltavská",
+            "Dělnická",
+            "Nádraží Holešovice"
+          ],
+          "info": "Dále jako linka 6 na Kubánské náměstí."
+        },
+        {
+          "line": 7,
+          "kind": "change",
+          "points": [
+            "Kotlářka",
+            "…",
+            "Želivského",
+            "Olšanské hřbitovy",
+            "Flora",
+            "Olšanské náměstí",
+            "Hlavní nádraží",
+            "Masarykovo nádraží",
+            "Bílá labuť"
+          ],
+          "info": "Část spojů končí na Olšanských hřbitovech."
+        },
+        {
+          "line": 9,
+          "kind": "change",
+          "points": [
+            "Sídliště Řepy",
+            "…",
+            "Nákladové nádraží Žižkov"
+          ],
+          "info": "Dále jako linka 10 na Sídliště Řepy."
+        },
+        {
+          "line": 10,
+          "kind": "change",
+          "points": [
+            "Sídliště Řepy",
+            "…",
+            "Želivského",
+            "Nákladové nádraží Žižkov"
+          ],
+          "info": "Dále jako linka 9 na Sídliště Řepy."
+        },
+        {
+          "line": 11,
+          "kind": "change",
+          "points": [
+            "Spořilov",
+            "…",
+            "Želivského",
+            "Vinice",
+            "Depo Hostivař",
+            "Ústřední dílny DP"
+          ],
+          "info": ""
+        },
+        {
+          "line": 16,
+          "kind": "suspended",
+          "points": [],
+          "info": "Po dobu tohoto opatření nejede."
+        },
+        {
+          "line": 34,
+          "kind": "suspended",
+          "points": [],
+          "info": "Po dobu tohoto opatření nejede."
+        },
+        {
+          "line": 95,
+          "kind": "change",
+          "points": [
+            "Ústřední dílny DP",
+            "…",
+            "Nákladové nádraží Žižkov",
+            "Želivského",
+            "Olšanské hřbitovy"
+          ],
+          "info": ""
+        },
+        {
+          "line": 98,
+          "kind": "change",
+          "points": [
+            "Sídliště Řepy",
+            "…",
+            "Olšanské hřbitovy"
+          ],
+          "info": ""
+        },
+        {
+          "line": 30,
+          "kind": "temporary",
+          "points": [
+            "Sídliště Ďáblice",
+            "Kobylisy",
+            "Bulovka",
+            "Palmovka",
+            "Ohrada",
+            "Spojovací"
+          ],
+          "info": "Denní provoz."
+        },
+        {
+          "line": 37,
+          "kind": "temporary",
+          "points": [
+            "Lehovec",
+            "Hloubětín",
+            "Nádraží Libeň",
+            "Balabenka",
+            "Palmovka",
+            "Ohrada",
+            "Spojovací"
+          ],
+          "info": "Denní provoz."
+        },
+        {
+          "line": 90,
+          "kind": "temporary",
+          "points": [
+            "Vozovna Kobylisy",
+            "Kobylisy",
+            "Bulovka",
+            "Palmovka",
+            "Ohrada",
+            "Spojovací"
+          ],
+          "info": "Noční provoz."
+        }
+      ]
+    },
+    {
+      "id": 735,
+      "name": "Obratiště Zvonařka",
+      "scope": "terminal",
+      "start": "2026-11-02T04:30:00+01:00",
+      "end": null,
+      "lines": [
+        13
+      ],
+      "standalone": false,
+      "rows": [
+        {
+          "line": 13,
+          "kind": "change",
+          "points": [
+            "Olšanské hřbitovy",
+            "…",
+            "Bruselská",
+            "Nuselské schody",
+            "Otakarova",
+            "Náměstí Bratří Synků"
+          ],
+          "info": "Výstup v ulici Na Zámecké, nástup v obratišti."
+        }
+      ]
+    },
+    {
+      "id": 1392,
+      "name": "Změny linek 5, 23, 34 a 35",
+      "scope": "other",
+      "start": "2026-12-19T04:30:00+01:00",
+      "end": null,
+      "lines": [
+        5,
+        23,
+        34,
+        35
+      ],
+      "standalone": true,
+      "rows": [
+        {
+          "line": 5,
+          "kind": "change",
+          "points": [
+            "Slivenec",
+            "…",
+            "Jindřišská",
+            "Masarykovo nádraží",
+            "Bílá labuť",
+            "Těšnov",
+            "Vltavská",
+            "Dělnická",
+            "Nádraží Holešovice"
+          ],
+          "info": "Dále jako linka 6 na Kubánské náměstí."
+        },
+        {
+          "line": 23,
+          "kind": "change",
+          "points": [
+            "Královka",
+            "…",
+            "Bílá labuť",
+            "Těšnov",
+            "Vltavská",
+            "Strossmayerovo náměstí",
+            "Dlouhá třída",
+            "Náměstí Republiky",
+            "Masarykovo nádraží",
+            "…",
+            "Královka"
+          ],
+          "info": ""
+        },
+        {
+          "line": 34,
+          "kind": "suspended",
+          "points": [],
+          "info": "Po dobu tohoto opatření nejede."
+        },
+        {
+          "line": 35,
+          "kind": "temporary",
+          "points": [
+            "Vozovna Žižkov",
+            "Biskupcova",
+            "Nákladové nádraží Žižkov",
+            "Olšanské náměstí",
+            "Hlavní nádraží",
+            "Masarykovo nádraží",
+            "Bílá labuť"
+          ],
+          "info": "Jezdí v pracovní dny.",
+          "workdays": true,
+          "except": [
+            "2026-12-23",
+            "2026-12-28",
+            "2026-12-29",
+            "2026-12-30",
+            "2026-12-31"
+          ],
+          "extra": 1479
+        }
+      ]
+    }
+  ]
+}
