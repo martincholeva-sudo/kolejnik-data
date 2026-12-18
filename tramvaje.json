@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-18T22:12:02Z",
+  "checkedAt": "2026-12-18T23:08:55Z",
   "events": [
     {
       "id": 217,
@@ -19,7 +19,7 @@
         95,
         98
       ],
-      "status": "regular"
+      "status": "ended"
     },
     {
       "id": 735,
