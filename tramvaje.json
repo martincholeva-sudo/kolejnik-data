@@ -1,26 +1,7 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-19T22:06:45Z",
+  "checkedAt": "2026-12-19T23:07:04Z",
   "events": [
-    {
-      "id": 217,
-      "name": "Nákladové nádraží Žižkov – Ohrada",
-      "scope": "both",
-      "start": "2026-10-11T00:00:00+02:00",
-      "end": "2026-12-18T23:59:00+01:00",
-      "lines": [
-        5,
-        7,
-        9,
-        10,
-        11,
-        16,
-        34,
-        95,
-        98
-      ],
-      "status": "ended"
-    },
     {
       "id": 735,
       "name": "Obratiště Zvonařka",
