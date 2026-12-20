@@ -34,4 +34,12 @@ Starší veřejné souhrny mohou zůstat v historii revizí. Bez poloh, evidenč
 Neúplné hodiny se nedopočítávají. Pro tutéž hodinu vítězí větší počet minutových vzorků, při shodě poslední měření.
 Výpadek zdroje ani chybná data nepřepíšou předchozí souhrn.
 
+Zvlášť ukládá do `status/useky-HH.json` počty průjezdů mezi dvěma po sobě jdoucími zastávkami
+a součet rozdílů skutečné a plánované jízdní doby v sekundách. Kladná hodnota znamená čas navíc,
+záporná kratší jízdu. Každý soubor odpovídá jedné hodině pražského času a pokrývá dnešek a předchozích
+28 kalendářních dnů. Zdroj zahrnuje až dvanáct posledních hodin. Opakované načtení stejného úseku
+v daném směru, dni a hodině nahradí hodnoty jen při větším počtu pozorování.
+Na podzim se dvě různé hodiny UTC se stejnou pražskou hodinou v jednom přehledu sečtou.
+Oba archivy mají nezávislou kontrolu a výpadek jednoho zdroje nebrání aktualizaci druhého.
+
 Zdroj [PID a Golemio, ROPID](https://pid.cz/o-systemu/opendata/), zpracováno pro Kolejník, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

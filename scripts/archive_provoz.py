@@ -8,6 +8,7 @@ import time
 import urllib.request
 
 URL = 'https://api.kolejnik.cz/api/tram-stats'
+SECTION_URL = 'https://api.kolejnik.cz/api/tram-sections?history=1'
 STATUS = Path(__file__).resolve().parents[1] / 'status'
 HOUR = 3600
 WINDOW = 28 * 24
@@ -21,14 +22,16 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
         raise ValueError('Redirected response')
 
 
-def fetch():
-    request = urllib.request.Request(URL, method='GET', headers={
+def fetch(url=URL):
+    if url not in (URL, SECTION_URL):
+        raise ValueError('Unexpected public statistics endpoint')
+    request = urllib.request.Request(url, method='GET', headers={
         'Accept': 'application/json', 'Accept-Encoding': 'identity',
         'User-Agent': 'Kolejnik-public-stats/1', 'Cache-Control': 'no-cache',
     })
     with urllib.request.build_opener(NoRedirect()).open(request, timeout=25) as response:
         headers = response.headers
-        if (response.status != 200 or response.geturl() != URL
+        if (response.status != 200 or response.geturl() != url
                 or headers.get_content_type() != 'application/json'
                 or headers.get_content_charset('utf-8') != 'utf-8'
                 or headers.get('Content-Encoding', 'identity').lower() != 'identity'):

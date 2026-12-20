@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['scripts/archive_provoz.py', '.github/workflows/tram-stats.yml']
+    paths: ['scripts/archive_provoz.py', 'scripts/archive_useky.py', '.github/workflows/tram-stats.yml']
   schedule:
     - cron: '41 */2 * * *'
 permissions:
@@ -22,14 +22,41 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           fetch-depth: 1
-      - run: python3 -m unittest discover -s tests -p 'test_archive_provoz.py'
-      - run: python3 scripts/archive_provoz.py
-      - name: Zapsat pouze ověřené hodinové souhrny
+      - name: Zkontrolovat a připravit souhrn provozu
+        id: provoz
+        continue-on-error: true
         run: |
-          if [ ! -f status/provoz.json ]; then exit 0; fi
-          git add -- status/provoz.json
+          python3 -m unittest discover -s tests -p 'test_archive_provoz.py'
+          python3 scripts/archive_provoz.py
+      - name: Zkontrolovat a připravit souhrny úseků
+        id: useky
+        continue-on-error: true
+        run: |
+          python3 -m unittest discover -s tests -p 'test_archive_useky.py'
+          python3 scripts/archive_useky.py
+      - name: Zapsat pouze ověřené hodinové souhrny
+        shell: bash
+        env:
+          PROVOZ: ${{ steps.provoz.outcome }}
+          USEKY: ${{ steps.useky.outcome }}
+        run: |
+          files=()
+          if [[ "$PROVOZ" == success && -f status/provoz.json ]]; then
+            files+=(status/provoz.json)
+          fi
+          if [[ "$USEKY" == success ]]; then
+            for h in {00..23}; do
+              file="status/useky-$h.json"
+              if [[ -f "$file" ]]; then files+=("$file"); fi
+            done
+          fi
+          if [[ ${#files[@]} == 0 ]]; then exit 0; fi
+          git add -- "${files[@]}"
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "Kolejník"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Aktualizovat hodinové souhrny PID" -- status/provoz.json
+          git commit -m "Aktualizovat hodinové souhrny PID" -- "${files[@]}"
           git push origin HEAD:main
+      - name: Ohlásit neúspěšnou část archivace
+        if: steps.provoz.outcome == 'failure' || steps.useky.outcome == 'failure'
+        run: exit 1
