@@ -2,7 +2,7 @@ name: Test data processing
 on:
   push:
     branches: [main]
-    paths: ['scripts/**', 'tests/**', 'config/**', '.github/workflows/**']
+    paths: ['scripts/**', 'tests/**', '.github/workflows/**']
   pull_request:
 permissions:
   contents: read

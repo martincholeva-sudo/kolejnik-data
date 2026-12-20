@@ -46,7 +46,7 @@ jobs:
         continue-on-error: true
         run: python scripts/update_walking.py
       - run: python scripts/verify_public_data.py
-      - name: Publish only validated data to web and mobile branches
+      - name: Publish only validated PID data to the shared web and mobile path
         run: |
           git -C target config user.name 'Kolejnik data updater'
           git -C target config user.email '41898282+github-actions[bot]@users.noreply.github.com'

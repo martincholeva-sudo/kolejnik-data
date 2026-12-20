@@ -8,15 +8,30 @@ NOW=dt.datetime(2026,10,26,9,tzinfo=dt.timezone.utc)
 TODAY='2026-10-26'
 def revision(folder,sha='a'*64,broken=False):
     days={(dt.date(2026,10,26)+dt.timedelta(days=i)).isoformat():None for i in range(14)}
-    m={'schema':2,'sha256':sha,'start':TODAY,'end':'2026-11-08','importedAt':NOW.isoformat(),'checkedAt':NOW.isoformat(),'days':{day:sha[:12]+'-'+day+'.json.gz' for day in days}}
+    m={'schema':2,'source':'https://data.pid.cz/PID_GTFS.zip','sha256':sha,'start':TODAY,'end':'2026-11-08','importedAt':NOW.isoformat(),'checkedAt':NOW.isoformat(),'days':{day:sha[:12]+'-'+day+'.json.gz' for day in days}}
     for day,name in m['days'].items():
-        raw={'schema':2,'sha256':sha if not broken else 'invalid','active':{day:['s']},'stops':[{},{}],'trips':[[],[]]}
+        raw={'schema':2,'source':'https://data.pid.cz/PID_GTFS.zip','sha256':sha if not broken else 'invalid','active':{day:['s']},'stops':[{},{}],'trips':[[],[]]}
         with gzip.open(folder/name,'wt',encoding='utf-8') as f:json.dump(raw,f)
     (folder/'manifest.json').write_text(json.dumps(m),encoding='utf-8');(folder/'walking-links.json').write_text('{"schema":1}',encoding='utf-8');return m
 
 def validate(folder,manifest=None):return validate_public(folder,manifest,today=TODAY,now=NOW if manifest is None else dt.datetime.fromisoformat(manifest['checkedAt']),min_stops=1,min_trips=1)
 
 class DataValidationTest(unittest.TestCase):
+    def test_only_official_pid_data_can_be_published(self):
+        with tempfile.TemporaryDirectory() as d:
+            folder=Path(d)
+            m=revision(folder)
+            for extra in ({'candidateOnly':True},{'scope':'other'},{'source':'https://example.invalid/'}):
+                with self.assertRaisesRegex(ValueError,'official PID'):
+                    validate(folder,{**m,**extra})
+            file=folder/m['days'][TODAY]
+            with gzip.open(file,'rt') as f:
+                raw=json.load(f)
+            with gzip.open(file,'wt') as f:
+                json.dump({**raw,'scope':'other'},f)
+            with self.assertRaisesRegex(ValueError,'official PID'):
+                validate(folder)
+
     def test_complete_revision(self):
         with tempfile.TemporaryDirectory() as d:
             p=Path(d);m=revision(p);self.assertEqual(validate(p),m)

@@ -5,7 +5,7 @@ from pathlib import Path
 
 if __name__ == '__main__':
     channel = sys.argv[1]
-    if channel not in {'data-v2', 'data-national'}:
+    if channel != 'data-v2':
         raise ValueError('Unexpected data channel')
     source = Path('target/spojeni') / channel
     destination = Path('spojeni') / channel

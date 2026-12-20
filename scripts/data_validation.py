@@ -12,7 +12,13 @@ def timestamp(m):
         return t
     except (ValueError,TypeError,AttributeError): raise ValueError('Missing or invalid source verification timestamp')
 
+def require_pid(data):
+    if (data.get('source') != 'https://data.pid.cz/PID_GTFS.zip'
+            or data.get('scope','pid') != 'pid' or data.get('candidateOnly')):
+        raise ValueError('Expected the official PID timetable')
+
 def validate_manifest(m,today=None,now=None):
+    require_pid(m)
     now=now or dt.datetime.now(dt.timezone.utc)
     today=today or now.astimezone(ZoneInfo('Europe/Prague')).date().isoformat()
     if m.get('schema')!=2 or not re.fullmatch('[a-f0-9]{64}',m.get('sha256','')): raise ValueError('Invalid manifest schema or revision')
@@ -28,6 +34,7 @@ def validate_manifest(m,today=None,now=None):
     return today
 
 def validate_bundle(raw,m,day,min_stops=10000,min_trips=10000):
+    require_pid(raw)
     if raw.get('schema')!=2 or raw.get('sha256')!=m['sha256'] or day not in raw.get('active',{}): raise ValueError('Bundle does not match the published revision or service day')
     if len(raw.get('stops',[]))<=min_stops or len(raw.get('trips',[]))<=min_trips: raise ValueError('Suspiciously incomplete PID feed')
 
