@@ -8,7 +8,7 @@ def save(raw, root=Path('status')):
     data = json.loads(raw)
     allowed = {'channel','revision','sourceCheckedAt','start','end','deliveryVerifiedAt',
                'webAndMobileVerified','updaterCommit','run'}
-    if set(data) != allowed or data['channel'] not in {'data-v2','data-national'}:
+    if set(data) != allowed or data['channel'] != 'data-v2':
         raise ValueError('Unexpected receipt fields')
     if data['webAndMobileVerified'] is not True or not re.fullmatch('[a-f0-9]{64}',data['revision']):
         raise ValueError('Only successfully verified deliveries can be recorded')

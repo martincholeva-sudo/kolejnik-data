@@ -14,7 +14,7 @@ class ReceiptTests(unittest.TestCase):
             save(json.dumps(self.receipt()),Path(folder))
             self.assertEqual(self.receipt(),json.loads((Path(folder)/'data-v2.json').read_text()))
     def test_unverified_or_extra_private_fields_are_not_written(self):
-        for d in [{**self.receipt(),'token':'not-public'},{**self.receipt(),'webAndMobileVerified':False},{**self.receipt(),'channel':'../elsewhere'},{**self.receipt(),'channel':'other'}]:
+        for d in [{**self.receipt(),'token':'not-public'},{**self.receipt(),'webAndMobileVerified':False},{**self.receipt(),'channel':'../elsewhere'},{**self.receipt(),'channel':'other'},{**self.receipt(),'channel':'data-national'}]:
             with tempfile.TemporaryDirectory() as folder:
                 with self.assertRaises(ValueError):save(json.dumps(d),Path(folder))
                 self.assertEqual([],list(Path(folder).iterdir()))
