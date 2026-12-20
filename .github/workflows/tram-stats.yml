@@ -1,0 +1,35 @@
+name: Archiv veřejných souhrnů tramvají
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/archive_provoz.py', '.github/workflows/tram-stats.yml']
+  schedule:
+    - cron: '41 */2 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: archive-tram-stats
+  cancel-in-progress: false
+jobs:
+  archive:
+    if: github.ref == 'refs/heads/main' && github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      PYTHONPATH: scripts:tests
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 1
+      - run: python3 -m unittest discover -s tests -p 'test_archive_provoz.py'
+      - run: python3 scripts/archive_provoz.py
+      - name: Zapsat pouze ověřené hodinové souhrny
+        run: |
+          if [ ! -f status/provoz.json ]; then exit 0; fi
+          git add -- status/provoz.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "Kolejník"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Aktualizovat hodinové souhrny PID" -- status/provoz.json
+          git push origin HEAD:main

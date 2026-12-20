@@ -23,3 +23,15 @@ Použij Python 3.13 a nastav `PYTHONPATH` na `scripts:tests`. Ve Windows odděl 
 ```sh
 python -m unittest discover -s tests -p 'test_*.py'
 ```
+
+## Statistika tramvají
+
+Samostatná úloha načítá z veřejného rozhraní Kolejníku hodinové souhrny.
+Uchovává posuvné okno 28 dnů v `status/provoz.json`. Každé dvě hodiny spojí novější podklady s archivem.
+Sleduje počty měření, součet kladných zpoždění, počet zpoždění od 90 sekund,
+klasifikované intervaly a nejvýše 12 výrazně opožděných směrových úseků za hodinu.
+Starší veřejné souhrny mohou zůstat v historii revizí. Bez poloh, evidenčních čísel, pořadí a uživatelských dat.
+Neúplné hodiny se nedopočítávají. Pro tutéž hodinu vítězí větší počet minutových vzorků, při shodě poslední měření.
+Výpadek zdroje ani chybná data nepřepíšou předchozí souhrn.
+
+Zdroj [PID a Golemio, ROPID](https://pid.cz/o-systemu/opendata/), zpracováno pro Kolejník, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
