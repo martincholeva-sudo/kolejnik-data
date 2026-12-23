@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-23T13:04:22Z",
+  "checkedAt": "2026-12-23T14:12:20Z",
   "events": [
     {
       "id": 735,
@@ -104,6 +104,212 @@
             "2026-12-31"
           ],
           "extra": 1479
+        }
+      ]
+    },
+    {
+      "id": 1591,
+      "name": "Harfa – Starý Hloubětín",
+      "scope": "both",
+      "start": "2027-01-06T00:45:00+01:00",
+      "end": "2027-01-06T04:45:00+01:00",
+      "lines": [
+        94
+      ],
+      "standalone": false,
+      "rows": [
+        {
+          "line": 94,
+          "kind": "change",
+          "points": [
+            "Slivenec",
+            "…",
+            "Nádraží Libeň",
+            "Harfa"
+          ],
+          "info": "Ze Slivence končí na Harfě."
+        }
+      ]
+    },
+    {
+      "id": 1592,
+      "name": "Špejchar – Strossmayerovo náměstí",
+      "scope": "both",
+      "start": "2027-01-09T07:00:00+01:00",
+      "end": "2027-01-10T16:00:00+01:00",
+      "lines": [
+        1,
+        8,
+        12,
+        25,
+        26,
+        91,
+        96
+      ],
+      "standalone": false,
+      "rows": [
+        {
+          "line": 1,
+          "kind": "change",
+          "points": [
+            "…",
+            "Hradčanská",
+            "Chotkovy sady",
+            "Malostranská",
+            "Čechův most",
+            "Strossmayerovo náměstí",
+            "…"
+          ],
+          "info": ""
+        },
+        {
+          "line": 8,
+          "kind": "change",
+          "points": [
+            "Starý Hloubětín",
+            "…",
+            "Strossmayerovo náměstí",
+            "Veletržní palác",
+            "Výstaviště"
+          ],
+          "info": "Linka je rozdělena. Část ze Starého Hloubětína končí na Výstavišti."
+        },
+        {
+          "line": 8,
+          "kind": "change",
+          "points": [
+            "Nádraží Podbaba",
+            "…",
+            "Hradčanská",
+            "Špejchar"
+          ],
+          "info": "Linka je rozdělena. Část od Nádraží Podbaba končí na Špejcharu."
+        },
+        {
+          "line": 12,
+          "kind": "change",
+          "points": [
+            "Sídliště Barrandov",
+            "…",
+            "Malostranská",
+            "Čechův most",
+            "Strossmayerovo náměstí",
+            "…",
+            "Lehovec"
+          ],
+          "info": ""
+        },
+        {
+          "line": 25,
+          "kind": "change",
+          "points": [
+            "…",
+            "Hradčanská",
+            "Chotkovy sady",
+            "Malostranská",
+            "Čechův most",
+            "Strossmayerovo náměstí",
+            "…"
+          ],
+          "info": ""
+        },
+        {
+          "line": 26,
+          "kind": "change",
+          "points": [
+            "…",
+            "Hradčanská",
+            "Chotkovy sady",
+            "Malostranská",
+            "Čechův most",
+            "Dlouhá třída",
+            "…"
+          ],
+          "info": ""
+        },
+        {
+          "line": 91,
+          "kind": "change",
+          "points": [
+            "…",
+            "Hradčanská",
+            "Chotkovy sady",
+            "Malostranská",
+            "Čechův most",
+            "Dlouhá třída",
+            "…"
+          ],
+          "info": ""
+        },
+        {
+          "line": 96,
+          "kind": "change",
+          "points": [
+            "…",
+            "Hradčanská",
+            "Chotkovy sady",
+            "Malostranská",
+            "Čechův most",
+            "Dlouhá třída",
+            "…"
+          ],
+          "info": ""
+        }
+      ]
+    },
+    {
+      "id": 1593,
+      "name": "Starý Hloubětín – Lehovec",
+      "scope": "both",
+      "start": "2027-01-15T00:30:00+01:00",
+      "end": "2027-01-15T04:20:00+01:00",
+      "lines": [
+        7,
+        12,
+        92,
+        94
+      ],
+      "standalone": false,
+      "rows": [
+        {
+          "line": 7,
+          "kind": "change",
+          "points": [
+            "…",
+            "Nademlejnská",
+            "Starý Hloubětín"
+          ],
+          "info": "Končí ve Starém Hloubětíně."
+        },
+        {
+          "line": 12,
+          "kind": "change",
+          "points": [
+            "…",
+            "Vozovna Hloubětín",
+            "Starý Hloubětín"
+          ],
+          "info": "Končí ve Starém Hloubětíně."
+        },
+        {
+          "line": 92,
+          "kind": "change",
+          "points": [
+            "…",
+            "Vozovna Hloubětín",
+            "Starý Hloubětín"
+          ],
+          "info": "Končí ve Starém Hloubětíně."
+        },
+        {
+          "line": 94,
+          "kind": "change",
+          "points": [
+            "…",
+            "Nademlejnská",
+            "Starý Hloubětín"
+          ],
+          "info": "Končí ve Starém Hloubětíně."
         }
       ]
     }
