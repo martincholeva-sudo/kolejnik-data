@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-23T13:04:22Z",
+  "checkedAt": "2026-12-23T14:12:20Z",
   "events": [
     {
       "id": 735,
@@ -14,31 +14,55 @@
       "status": "regular"
     },
     {
-      "id": 1507,
+      "id": 1591,
       "name": "Harfa – Starý Hloubětín",
       "scope": "both",
       "start": "2027-01-06T00:45:00+01:00",
       "end": "2027-01-06T04:45:00+01:00",
-      "lines": [],
-      "status": "preview"
+      "lines": [
+        94
+      ],
+      "status": "regular"
     },
     {
-      "id": 1507,
+      "id": 1592,
       "name": "Špejchar – Strossmayerovo náměstí",
       "scope": "both",
       "start": "2027-01-09T07:00:00+01:00",
       "end": "2027-01-10T16:00:00+01:00",
-      "lines": [],
-      "status": "preview"
+      "lines": [
+        1,
+        8,
+        12,
+        25,
+        26,
+        91,
+        96
+      ],
+      "status": "regular"
     },
     {
-      "id": 1507,
+      "id": 1592,
+      "name": "Malostranská – nábřeží Edvarda Beneše",
+      "scope": "stop",
+      "start": "2027-01-09T07:00:00+01:00",
+      "end": "2027-01-10T16:00:00+01:00",
+      "lines": [],
+      "status": "regular"
+    },
+    {
+      "id": 1593,
       "name": "Starý Hloubětín – Lehovec",
       "scope": "both",
       "start": "2027-01-15T00:30:00+01:00",
       "end": "2027-01-15T04:20:00+01:00",
-      "lines": [],
-      "status": "preview"
+      "lines": [
+        7,
+        12,
+        92,
+        94
+      ],
+      "status": "regular"
     },
     {
       "id": 1507,
