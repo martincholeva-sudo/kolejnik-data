@@ -1,11 +1,11 @@
 {
   "channel": "data-v2",
   "revision": "78612f239d139b519c3bc8d22a9e81fc11781f979aa8224f94568c3ff18a2fba",
-  "sourceCheckedAt": "2026-12-24T17:42:21.507715+00:00",
+  "sourceCheckedAt": "2026-12-24T23:27:42.098789+00:00",
   "start": "2026-12-24",
   "end": "2027-01-06",
-  "deliveryVerifiedAt": "2026-12-24T17:43:47.429711+00:00",
+  "deliveryVerifiedAt": "2026-12-24T23:29:24.186392+00:00",
   "webAndMobileVerified": true,
-  "updaterCommit": "a3e1cc1c58650c2d9df7da7c665186e522886a9b",
-  "run": "51636697304"
+  "updaterCommit": "f9ea7c5e76ca73d82cef68aa1b87156dd3d81a7c",
+  "run": "51686248546"
 }
