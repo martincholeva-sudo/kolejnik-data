@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-23T13:04:22Z",
+  "checkedAt": "2026-12-26T21:01:44Z",
   "events": [
     {
       "id": 735,
@@ -13,31 +13,141 @@
       "noReplacement": true
     },
     {
-      "id": 1507,
+      "id": 1591,
       "name": "Harfa – Starý Hloubětín",
       "scope": "both",
       "start": "2027-01-06T00:45:00+01:00",
       "end": "2027-01-06T04:45:00+01:00",
-      "history": [],
-      "replacements": []
+      "history": [
+        {
+          "at": "2026-12-26T21:01:44Z",
+          "kind": "changed"
+        }
+      ],
+      "replacements": [
+        {
+          "line": "912",
+          "points": [
+            "Lehovec",
+            "Hloubětín",
+            "Nádraží Libeň"
+          ],
+          "info": "Prodloužená linka. Nástup na Harfě.",
+          "start": "2027-01-06T00:45:00+01:00",
+          "end": "2027-01-06T04:45:00+01:00"
+        },
+        {
+          "line": "953",
+          "points": [
+            "Lehovec",
+            "Hloubětín",
+            "Nádraží Libeň"
+          ],
+          "info": "Prodloužená linka. Nástup na Harfě.",
+          "start": "2027-01-06T00:45:00+01:00",
+          "end": "2027-01-06T04:45:00+01:00"
+        }
+      ]
     },
     {
-      "id": 1507,
+      "id": 1592,
       "name": "Špejchar – Strossmayerovo náměstí",
       "scope": "both",
       "start": "2027-01-09T07:00:00+01:00",
       "end": "2027-01-10T16:00:00+01:00",
-      "history": [],
+      "history": [
+        {
+          "at": "2026-12-26T21:01:44Z",
+          "kind": "changed"
+        }
+      ],
+      "replacements": [
+        {
+          "line": "X1",
+          "points": [
+            "Hradčanská",
+            "Letenské náměstí",
+            "Strossmayerovo náměstí"
+          ],
+          "info": "Pouze denní provoz. Uvedený interval platí pro celou výluku.",
+          "start": "2027-01-09T07:00:00+01:00",
+          "end": "2027-01-10T16:00:00+01:00"
+        },
+        {
+          "line": "X91",
+          "points": [
+            "Hradčanská",
+            "Letenské náměstí",
+            "Strossmayerovo náměstí",
+            "Náměstí Republiky"
+          ],
+          "info": "Pouze noční provoz. Uvedený interval platí pro celou výluku.",
+          "start": "2027-01-09T07:00:00+01:00",
+          "end": "2027-01-10T16:00:00+01:00"
+        }
+      ]
+    },
+    {
+      "id": 1592,
+      "name": "Malostranská – nábřeží Edvarda Beneše",
+      "scope": "stop",
+      "start": "2027-01-09T07:00:00+01:00",
+      "end": "2027-01-10T16:00:00+01:00",
+      "history": [
+        {
+          "at": "2026-12-26T21:01:44Z",
+          "kind": "new"
+        }
+      ],
       "replacements": []
     },
     {
-      "id": 1507,
+      "id": 1593,
       "name": "Starý Hloubětín – Lehovec",
       "scope": "both",
       "start": "2027-01-15T00:30:00+01:00",
       "end": "2027-01-15T04:20:00+01:00",
-      "history": [],
-      "replacements": []
+      "history": [
+        {
+          "at": "2026-12-26T21:01:44Z",
+          "kind": "changed"
+        }
+      ],
+      "replacements": [
+        {
+          "line": "X92",
+          "points": [
+            "Starý Hloubětín",
+            "Hloubětín",
+            "Lehovec"
+          ],
+          "info": "Náhradní autobus.",
+          "start": "2027-01-15T00:30:00+01:00",
+          "end": "2027-01-15T04:20:00+01:00"
+        },
+        {
+          "line": "912",
+          "points": [
+            "Lehovec",
+            "Hloubětín",
+            "Starý Hloubětín"
+          ],
+          "info": "Prodloužená linka.",
+          "start": "2027-01-15T00:30:00+01:00",
+          "end": "2027-01-15T04:20:00+01:00"
+        },
+        {
+          "line": "953",
+          "points": [
+            "Lehovec",
+            "Hloubětín",
+            "Starý Hloubětín"
+          ],
+          "info": "Prodloužená linka.",
+          "start": "2027-01-15T00:30:00+01:00",
+          "end": "2027-01-15T04:20:00+01:00"
+        }
+      ]
     },
     {
       "id": 1507,
